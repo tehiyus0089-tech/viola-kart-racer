@@ -5,14 +5,15 @@
 [![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/tehiyus0089-tech/viola-kart-racer/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
 
 An original pastel kart racing game that plays offline in a desktop browser.
-Race 3 laps against 7 AI racers, pick up stars on the track and spend them on
-boosts to overtake, and cross the finish first.
+Race 3 laps against 7 AI racers on a hilly, curving track, grab stars to
+charge your boost, and cross the finish line first.
 
-- Track with hills, curves, a start/finish gate and roadside scenery
-- 8 karts on the starting grid, live position and lap counter
-- Star pickups that charge a boost, speedometer and minimap HUD
+- Pseudo-3D road with hills, curves, a start/finish gantry and roadside scenery
+- 8 blocky racers on the starting grid, each with their own colours
+- Star pickups that charge a boost meter, with boost flames at full speed
+- HUD with lap counter, race position, standings, speedometer and minimap
 - Keyboard controls (arrows or WASD, Space/Shift to boost) and touch controls
-- Synthesized sound effects and music, no audio files and no network requests
+- Synthesized sound effects and engine sound, no audio files, no network requests
 
 ## Play
 
